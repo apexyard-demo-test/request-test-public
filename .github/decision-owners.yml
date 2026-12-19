@@ -1,0 +1,13 @@
+version: 1
+areas:
+  design:
+    owners: ["@me2resh"]
+    sign-in: github
+  content:
+    owners: ["person:content-owner"]
+    languages: [en]
+    sign-in: email-link
+rules:
+  owners-may-approve-own-request: false
+  reminder-after-days: 1
+  digest-hour-utc: 20
